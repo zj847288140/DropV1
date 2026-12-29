@@ -1,0 +1,14 @@
+# Runtime: Windows 10/11 + Python 3.10+; Win7 builds use Python 3.8 + build_win7.bat
+customtkinter>=5.2,<7
+tkinterdnd2>=0.7,<1
+pillow>=10,<12
+pystray>=0.19,<1
+keyboard>=0.13,<1
+python-docx>=0.8.11,<1.2
+openpyxl>=3.0.10,<3.2
+xlrd>=2.0,<3
+python-pptx>=0.6.21,<1.1
+PyPDF2>=3.0,<4
+
+# Build-time only; not needed for development runs
+pyinstaller>=6.0,<7
